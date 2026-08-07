@@ -32,3 +32,6 @@ dist/
 # IDE and OS files
 .idea/
 .DS_Store
+
+# VSCode configurations
+.vscode/
