@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "/home/chris-gonzales/miniconda3/envs/gemini_env/bin/python",
+  "chat.tools.terminal.autoApprove": {
+    "conda": true,
+    "/bin/python3": true,
+    "command": true,
+    "git -C /home/chris-gonzales/repos/agentic_ai_work": true,
+    "git -C /home/chris-gonzales/repos/agentic_ai_work/agentic_ai_course": true
+  },
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

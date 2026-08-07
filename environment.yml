@@ -1,0 +1,14 @@
+name: gemini_env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - pydantic
+  - pip
+  - pip:
+      - google-genai<3.0.0
+      - python-dotenv
