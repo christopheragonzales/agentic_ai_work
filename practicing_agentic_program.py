@@ -106,3 +106,5 @@ if __name__ == "__main__":
     response_2 = generate_response()
     print("\nAfter Round 2:")
     print(response_2.output_text)  # type: ignore
+    print("\nAfter Round 2 History:")
+    print(history)
