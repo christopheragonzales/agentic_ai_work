@@ -37,10 +37,10 @@ def generate_response():
         input=history,
     )
 
-    for step in response.steps:
+    for step in response.steps:  # type: ignore
         history.append(step.model_dump())
 
-    return response.steps[-1].content[0].text
+    return response.steps[-1].content[0].text  # type: ignore
 
 
 def transcript(history):
